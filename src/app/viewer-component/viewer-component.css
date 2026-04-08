@@ -1,0 +1,10 @@
+.container {
+  text-align: center;
+}
+
+.viewer {
+  width: 600px;
+  height: 600px;
+  margin: 20px auto;
+  background: black;
+}
